@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+  <!-- Use the SAME host you whitelist below -->
+  <key>API_BASE_URL</key>
+  <string>http://andrazs-macbook-pro.local:8000</string>
+
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSAllowsArbitraryLoads</key><false/>
+    <key>NSExceptionDomains</key>
+    <dict>
+      <!-- Your Mac's .local hostname (lowercase for safety) -->
+      <key>andrazs-macbook-pro.local</key>
+      <dict>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+        <key>NSIncludesSubdomains</key><true/>
+        <key>NSAllowsLocalNetworking</key><true/>
+      </dict>
+
+      <!-- Optional: your Mac’s current LAN IP (update if it changes) -->
+      <!-- EDUROAM IP: 193.2.177.118 -->
+      <!-- HOME IP: 192.168.0.237 -->
+      <!-- MOBILE DATA IP: 172.20.10.4 -->
+      <key>172.20.10.4</key>
+      <dict>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+        <key>NSIncludesSubdomains</key><true/>
+        <key>NSAllowsLocalNetworking</key><true/>
+      </dict>
+
+      <!-- Useful for the Simulator -->
+      <key>127.0.0.1</key>
+      <dict>
+        <key>NSAllowsLocalNetworking</key><true/>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+      </dict>
+      <key>localhost</key>
+      <dict>
+        <key>NSAllowsLocalNetworking</key><true/>
+        <key>NSExceptionAllowsInsecureHTTPLoads</key><true/>
+      </dict>
+    </dict>
+  </dict>
+
+  <key>UIFileSharingEnabled</key>
+  <true/>
+
+</dict>
+</plist>
